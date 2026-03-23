@@ -1,0 +1,155 @@
+@font-face {
+    font-family: 'Open Sans';
+    src: url('fonts/OpenSans-Regular.ttf') format('truetype');
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    margin: 20px;
+    background: #ffffff;
+    color: #2e1f46;
+}
+
+footer {
+    background: linear-gradient(120deg, #8a2be2 0%, #c080ff 50%, #ff69b4 100%);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 -4px 16px rgba(138, 43, 226, 0.35);
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 1.3rem;
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+header {
+    margin-bottom: 20px;
+    background: linear-gradient(120deg, #8a2be2 0%, #c080ff 50%, #ff69b4 100%);
+    border-radius: 10px;
+    padding: 16px;
+    color: #fff;
+}
+
+header h1 {
+    margin: 0 0 12px;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+header nav a {
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+header nav a:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.link-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.link-card {
+    background: linear-gradient(180deg, rgba(234, 177, 255, 0.30), rgba(186, 111, 255, 0.20));
+    border: 1px solid #c58bff;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(138, 43, 226, 0.18);
+}
+
+.link-card h3 {
+    margin-top: 0;
+    color: #50197f;
+}
+
+.link-card p {
+    margin: 8px 0 8px;
+    color: #4a1c67;
+}
+
+.link-price {
+    font-size: 0.95rem;
+    color: #8812b9;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.link-btn {
+    display: inline-block;
+    background: #8a2be2;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.link-btn:hover {
+    background: #6a1abf;
+    transform: translateY(-1px);
+}
+
+a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #8a2be2;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* Página de Política de Segurança */
+.security-policy {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.30);
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.security-policy h1,
+.security-policy h2,
+.security-policy h3 {
+    color: #ffd6ff;
+}
+
+.security-policy p,
+.security-policy li {
+    color: #f8eafd;
+    line-height: 1.6;
+}
+
+.security-policy ul {
+    margin-left: 1.2rem;
+}
+
+.security-policy pre,
+.security-policy code {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffddff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
